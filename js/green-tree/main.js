@@ -26,7 +26,7 @@ fetch("img/green-tree/tree.svg")
 
 function init() {
 /* ===== ИМЯ: поменяй здесь — подставится в заголовок и финал ===== */
-const NAME = "Алла";
+const NAME = "Ира";
 document.getElementById("title-name").textContent = NAME;
 document.getElementById("final-name").textContent = NAME;
 document.title = `${NAME}, С Новым годом! 🎄`;
